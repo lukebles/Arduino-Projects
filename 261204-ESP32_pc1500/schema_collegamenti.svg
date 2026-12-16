@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600">
+<rect width="1120" height="600" fill="#fff"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#142d44} .wire{stroke:#233c51;stroke-width:3;fill:none;stroke-linejoin:round;stroke-linecap:round} .lab{font-size:18px} .small{font-size:15px} .part{fill:#fff;stroke:#233c51;stroke-width:3}</style>
+<text x="40" y="42" font-size="27" font-weight="bold">ESP32 → CE-150 · controllo via Wi-Fi</text>
+<text x="40" y="72" class="lab">Invio dalla pagina web; uscita audio digitale con livello regolabile.</text>
+<rect x="40" y="120" width="160" height="245" rx="12" fill="#eaf3fa" stroke="#61829b" stroke-width="2"/>
+<text x="65" y="150" font-size="22" font-weight="bold">ESP32</text><text x="65" y="174" class="small">WROOM-32</text>
+<text x="97" y="212" class="small">GPIO 25</text><text x="65" y="262" class="small">Wi-Fi AP</text><text x="65" y="286" font-size="12">sharp-pc-1500</text><text x="55" y="320" font-size="12">Alimentazione USB</text><text x="119" y="351" class="small">GND</text>
+<path d="M200 210 H260 M350 210 H450 V245" class="wire"/>
+<rect x="260" y="195" width="90" height="30" class="part"/><text x="267" y="183" class="lab">R1 · 1 kΩ</text>
+<rect x="432" y="245" width="36" height="110" class="part"/>
+<path d="M450 355 V435 M535 300 H469 M469 300 L484 291 M469 300 L484 309" class="wire"/>
+<text x="488" y="358" class="lab">P1 · 10 kΩ</text><text x="488" y="381" class="small">lineare / trimmer</text>
+<path d="M535 300 H610 M625 300 H925" class="wire"/>
+<path d="M610 277 V323 M625 277 V323" class="wire"/>
+<text x="643" y="259" class="lab">C1 · 1 µF</text><text x="643" y="281" class="small">non polarizzato</text>
+<rect x="925" y="242" width="160" height="104" rx="9" fill="#edf7ef" stroke="#6b9376" stroke-width="2"/>
+<text x="945" y="267" class="lab" font-weight="bold">CE-150 · EAR</text><text x="945" y="296" class="small">Punta: segnale</text><text x="945" y="326" class="small">Corpo: massa</text>
+<path d="M140 365 V435 H940 V346" class="wire"/>
+<circle cx="450" cy="435" r="5" fill="#233c51"/>
+
+
+
+
+<path d="M550 435 V453 M533 453 H567 M539 461 H561 M545 469 H555" class="wire"/>
+<text x="584" y="465" class="small">Massa comune ESP32 / jack</text>
+<rect x="40" y="498" width="1045" height="73" rx="9" fill="#f4f7fa"/>
+<text x="60" y="525" class="lab">Jack mono da 3,5 mm. Iniziare con P1 a metà corsa e regolare durante le prove.</text>
+<text x="60" y="551" class="small">Wi-Fi sharp-pc-1500 → 192.168.4.1 → CLOAD sullo Sharp → Upload dalla pagina web.</text>
+</svg>

@@ -1,0 +1,55 @@
+=== test_news ===
+10 TEXT
+20 CSIZE 1
+30 COLOR 0
+40 LPRINT "IL FATTO QUOTIDIANO"
+50 LPRINT "VEN 27 NOV 2026 08:15:00"
+60 LPRINT
+70 CSIZE 2
+80 LPRINT "E' UNA NOTIZIA"
+90 GOSUB 30010
+100 LPRINT "'NUOVA': PERCHE'?"
+110 GOSUB 30010
+120 LPRINT "------------------"
+130 LF 1
+140 CLS
+150 WAIT 128
+160 PRINT "NEWS DEL FATTO QUOTIDIANO"
+170 WAIT 0
+180 CHAIN "NEWS"
+30010 GRAPH:SORGN:GLCURSOR (0,4):TEXT:RETURN
+IMG 284 byte, trama 8559 bit, durata 26.9574 s
+Intestazione piccola, titolo normale, date italiane e fusi non nulli verificati.
+24 combinazioni stampa verificate; rotazione 0-1-2-3-0 e colore fisso OK.
+Test superati. IMG massima di prova: 3909 byte.
+20 notizie, CSIZE 1, descrizione 0, rotazione 0: 3 gruppi OK.
+20 notizie, CSIZE 1, descrizione 0, rotazione 1: 3 gruppi OK.
+20 notizie, CSIZE 1, descrizione 1200, rotazione 0: 10 gruppi OK.
+20 notizie, CSIZE 1, descrizione 1200, rotazione 1: 10 gruppi OK.
+20 notizie, CSIZE 2, descrizione 0, rotazione 0: 4 gruppi OK.
+20 notizie, CSIZE 2, descrizione 0, rotazione 1: 4 gruppi OK.
+20 notizie, CSIZE 2, descrizione 1200, rotazione 0: 20 gruppi OK.
+20 notizie, CSIZE 2, descrizione 1200, rotazione 1: 20 gruppi OK.
+Avvio, top 20, deduplica e ordine cronologico verificati.
+Stati rete: assenza/ripristino, deduplica, guasti sovrapposti, avvio offline, colori, 18 colonne, LCD, IMG e trama OK.
+=== test_annotations ===
+Annotazioni: UTF-8, parole letterali, 10 parole, note CSIZE 1, sottolineatura su due larghezze e a capo, IMG/trama, cache FIFO 100, duplicati, omonimi e fallback offline OK.
+=== test_nyt ===
+NYT: parsing RSS sintetico, tracker indipendenti, priorita e una sola notizia NYT per ciclo, traduzione validata, sottolineature solo IT, cache condivisa, fallback EN, CSIZE 1/2, IMG e trama OK.
+=== test_meteo_spaces ===
+TEMPERATURA 3.8 C
+UMIDITA' 80 %
+PRESSIONE 1029.7 HPA
+MIN/MAX -5.9 / 10.5 C
+VENTO 1.6 KM/H
+RAFFICA MAX 11.3 KM/H
+PIOGGIA 0.0 MM
+INTENSITA' 0.0 MM/H
+PUNTO RUGIADA 0.7 C
+PERCEPITA 3.2 C
+Meteo IMG: 496 byte. Titoli 600, spazi, parole, CSIZE e dati mancanti/scaduti OK.
+=== test_startup ===
+Rassegna completa: 905 byte.
+Avvio: opzioni indipendenti, ultima per fonte, feed mancanti, ordine, deduplica, meteo opzionale, separazione per limite IMG e trama OK.
+=== test_print_layout ===
+Layout: un solo LF 1 dopo l'ultimo separatore e prima di CHAIN, separatori tutti CSIZE 2, tre misure grandi su righe singole, misure secondarie piccole, notizie miste, avvisi, avvio senza fonti, misure parziali, precisione e IMG/trama OK.

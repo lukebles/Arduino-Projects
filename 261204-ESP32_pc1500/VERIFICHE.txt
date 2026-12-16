@@ -1,0 +1,18 @@
+Test host tokenizer (g++ -std=c++11 -I. tools/verifica_tokenizer.cpp SharpBasic1500.cpp -o /tmp/verifica; /tmp/verifica data/*.bas):
+data/BANNER-BLOCCHI.bas: 2935 byte, 127 righe, Nessun errore (linea 0)
+data/BANNER-ESTESO.bas: 6041 byte, 185 righe, Nessun errore (linea 0)
+data/BANNER.bas: 4615 byte, 148 righe, Nessun errore (linea 0)
+data/CIAOLUCA.bas: 19 byte, 1 righe, Nessun errore (linea 0)
+data/MICROMUR.bas: 2007 byte, 95 righe, Nessun errore (linea 0)
+data/PC-SYNTHE.bas: 1749 byte, 44 righe, Nessun errore (linea 0)
+data/PLOT2P.bas: 1493 byte, 42 righe, Nessun errore (linea 0)
+data/PLOT2R.bas: 1451 byte, 44 righe, Nessun errore (linea 0)
+data/PLOT3C.bas: 1667 byte, 48 righe, Nessun errore (linea 0)
+data/PLOT3R.bas: 1693 byte, 50 righe, Nessun errore (linea 0)
+data/SPIRO4-BASIC.bas: 462 byte, 21 righe, Nessun errore (linea 0)
+data/SPIRO4.bas: 3267 byte, 91 righe, Nessun errore (linea 0)
+
+Geometria: massimo 36 vertici inclusi separatori, 8 intersezioni per scansione, coordinate quantizzate controllate.
+Non eseguita compilazione ESP32 ne collaudo Sharp/CE-150.
+
+Versione 5.0: confronto byte per byte con i quattro sorgenti originali SharpBasic1500 e SharpCassette1500 riuscito. I 12 BASIC sono identici a V4 e il tokenizer host li ha riconvertiti tutti senza errori. JavaScript: node --check riuscito. Nessuna route web di modifica, eliminazione o formattazione; nessuna menzione del filesystem nella pagina HTML. Compilazione Arduino e prova hardware non eseguite.
